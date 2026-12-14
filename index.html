@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Radif: AI replies for customer messages (demo)</title>
+<meta name="description" content="A fictional AI assistant that drafts customer replies in Arabic and English. Demo concept by Mohamed Abdelaadim.">
+<meta name="theme-color" content="#f4f6f9">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230c1322'/%3E%3Cpath d='M8 11h16M8 16h11M8 21h7' stroke='%23ff6a2b' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#main" data-ar="انتقل إلى المحتوى">Skip to content</a>
+<header>
+  <a class="logo" href="#top" translate="no">
+    <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0c1322"/><path d="M8 11h16M8 16h11M8 21h7" stroke="#ff6a2b" stroke-width="3" stroke-linecap="round"/></svg>
+    <span data-ar="رديف">Radif</span>
+  </a>
+  <button class="burger" data-menu aria-expanded="false" aria-label="Menu" data-ar-label="القائمة"><span></span><span></span></button>
+  <nav aria-label="Main">
+    <a href="#features" data-ar="المزايا">Features</a>
+    <a href="#pricing" data-ar="الأسعار">Pricing</a>
+    <a href="#faq" data-ar="أسئلة شائعة">FAQ</a>
+    <a class="btn solid small" href="#start" data-ar="ابدأ مجانًا">Start free</a>
+  </nav>
+  <button class="lang" data-lang-toggle lang="ar" data-ar="EN">العربية</button>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <h1><span data-ar="ردّ على كل رسالة">Answer every customer</span> <span class="hot" data-scramble data-ar="قبل أن تبرد">before they leave</span></h1>
+  <p data-ar="رديف يقرأ رسائل عملائك ويكتب لك الرد بالعربية الخليجية أو الإنجليزية. أنت تراجع، ثم ترسل بضغطة.">Radif reads your shop’s messages and drafts the reply in Gulf Arabic or English. You check it, then send with one press.</p>
+  <div class="actions"><a class="btn solid" href="#start" data-ar="ابدأ تجربة مجانية">Start a free trial</a><a class="btn" href="#demo" data-ar="جرّب صندوق الرسائل">Try the inbox</a></div>
+
+  <div class="app" id="demo" role="group" aria-label="Interactive product demo" data-ar-label="عرض تفاعلي للمنتج">
+    <ul class="threads">
+      <li><button data-thread="0" aria-pressed="true"><b data-ar="نورة">Noura</b><span data-ar="هل يتوفر مقاس ٣٨؟">Do you have size 38?</span></button></li>
+      <li><button data-thread="1" aria-pressed="false"><b data-ar="فهد">Fahad</b><span data-ar="متى يصل طلبي؟">When will my order arrive?</span></button></li>
+      <li><button data-thread="2" aria-pressed="false"><b data-ar="ليان">Layan</b><span data-ar="أريد استبدال القطعة">I want to swap an item</span></button></li>
+    </ul>
+    <div class="chat">
+      <p class="msg in"></p>
+      <div class="draft">
+        <p class="who" data-ar="رد مقترح من رديف">Suggested by Radif</p>
+        <p class="msg out" aria-live="polite"></p>
+        <div class="row"><button class="btn solid small" data-send data-ar="أرسل الرد">Send reply</button><button class="btn small" data-again data-ar="اقترح صيغة أخرى">Rewrite it</button><span class="sent" role="status"></span></div>
+      </div>
+    </div>
+  </div>
+  <p class="demo-note" data-ar="محادثات وأسماء تجريبية. لا يتم إرسال أي شيء.">Sample conversations and names. Nothing is sent.</p>
+</section>
+
+<section class="features wrap" id="features" aria-labelledby="f-h">
+  <h2 id="f-h" data-split data-ar="ما الذي يفعله رديف">What Radif does all day</h2>
+
+  <article>
+    <div><h3 data-ar="يكتب كما يتكلم عملاؤك">Writes the way your customers talk</h3><p data-ar="يفهم اللهجة الخليجية والإنجليزية والخليط بينهما، ويرد بنفس لغة الرسالة.">It follows Gulf dialect, English and the mix of both, and answers in the language it was asked in.</p></div>
+    <div class="ui bubbles" aria-hidden="true"><p dir="rtl" lang="ar">شلونكم؟ عندكم توصيل اليوم؟</p><p dir="rtl" lang="ar" class="me">هلا فيك، نعم نوصل اليوم لين الساعة ٩.</p><p dir="ltr" lang="en">Can I pay on delivery?</p><p dir="ltr" lang="en" class="me">Yes, cash or card at the door.</p></div>
+  </article>
+
+  <article>
+    <div><h3 data-ar="يعرف متى يسكت ويناديك">Knows when to stop and call you</h3><p data-ar="الشكاوى والاسترجاع والمبالغ الكبيرة تذهب إلى شخص من فريقك، مع ملخص من سطرين.">Complaints, refunds and large orders go to a person on your team, with a two-line summary.</p></div>
+    <div class="ui flow" aria-hidden="true">
+      <svg viewBox="0 0 400 220">
+        <path id="p1" d="M70 110H180"/><path id="p2" d="M220 110C270 110 260 45 320 45"/><path id="p3" d="M220 110C270 110 260 175 320 175"/>
+        <circle class="pulse" r="5"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+        <circle class="pulse" r="5"><animateMotion dur="2.6s" begin="1.3s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+        <circle class="node" cx="50" cy="110" r="26"/><circle class="node hub" cx="200" cy="110" r="32"/><circle class="node" cx="340" cy="45" r="26"/><circle class="node" cx="340" cy="175" r="26"/>
+      </svg>
+      <ul><li data-ar="رسالة">Message</li><li data-ar="رديف">Radif</li><li data-ar="رد تلقائي">Draft reply</li><li data-ar="فريقك">Your team</li></ul>
+    </div>
+  </article>
+
+  <article>
+    <div><h3 data-ar="بنبرة متجرك">Sounds like your shop</h3><p data-ar="اختر النبرة مرة واحدة، أو الصق ردودًا كتبتها سابقًا وسيتعلم منها.">Choose a tone once, or paste replies you have written before and it picks up your habits.</p></div>
+    <div class="ui tone">
+      <div class="seg" role="group" aria-label="Reply tone" data-ar-label="نبرة الرد"><button data-tone="0" aria-pressed="true" data-ar="ودّي">Friendly</button><button data-tone="1" aria-pressed="false" data-ar="رسمي">Formal</button><button data-tone="2" aria-pressed="false" data-ar="مختصر">Brief</button></div>
+      <p aria-live="polite" id="tone-out"></p>
+    </div>
+  </article>
+</section>
+
+<section class="pricing wrap" id="pricing" aria-labelledby="p-h">
+  <h2 id="p-h" data-split data-ar="أسعار واضحة">Plain prices</h2>
+  <p class="lead" data-ar="كل الأسعار هنا تجريبية لأغراض العرض.">All prices on this page are sample figures for the demo.</p>
+  <div class="seg billing" role="group" aria-label="Billing period" data-ar-label="فترة الدفع"><button data-bill="m" aria-pressed="true" data-ar="شهري">Monthly</button><button data-bill="y" aria-pressed="false" data-ar="سنوي: شهران مجانًا">Yearly: 2 months free</button></div>
+  <ul class="plans">
+    <li><h3 data-ar="البداية">Starter</h3><p class="cost num"><b data-m="0" data-y="0">0</b><span data-ar="درهم شهريًا (تجريبي)">AED a month (sample)</span></p><ul><li data-ar="١٠٠ رسالة شهريًا (حد تجريبي)">100 messages a month (sample limit)</li><li data-ar="مستخدم واحد">One user</li><li data-ar="العربية والإنجليزية">Arabic and English</li></ul><a class="btn" href="#start" data-ar="ابدأ مجانًا">Start free</a></li>
+    <li class="pick"><h3 data-ar="المتجر">Shop</h3><p class="cost num"><b data-m="149" data-y="124">149</b><span data-ar="درهم شهريًا (تجريبي)">AED a month (sample)</span></p><ul><li data-ar="٣٬٠٠٠ رسالة شهريًا (حد تجريبي)">3,000 messages a month (sample limit)</li><li data-ar="٥ مستخدمين (حد تجريبي)">5 users (sample limit)</li><li data-ar="تحويل الشكاوى للفريق">Hand-off to your team</li><li data-ar="نبرة متجرك">Your own tone</li></ul><a class="btn solid" href="#start" data-ar="اختر خطة المتجر">Choose Shop</a></li>
+    <li><h3 data-ar="السلسلة">Chain</h3><p class="cost num"><b data-m="499" data-y="416">499</b><span data-ar="درهم شهريًا (تجريبي)">AED a month (sample)</span></p><ul><li data-ar="رسائل بلا حد">Unlimited messages</li><li data-ar="عدة فروع">Several branches</li><li data-ar="تقارير أسبوعية">Weekly reports</li><li data-ar="مساعدة في الإعداد">Setup help</li></ul><a class="btn" href="#start" data-ar="تحدث معنا">Talk to us</a></li>
+  </ul>
+</section>
+
+<section class="faq wrap" id="faq" aria-labelledby="q-h">
+  <h2 id="q-h" data-split data-ar="أسئلة قبل أن تبدأ">Before you start</h2>
+  <div>
+    <details><summary data-ar="هل يرسل الرد من دون موافقتي؟">Does it send replies without me?</summary><p data-ar="لا، إلا إذا فعّلت ذلك لأنواع محددة من الأسئلة مثل أوقات العمل.">No, unless you switch that on for narrow questions such as opening hours.</p></details>
+    <details><summary data-ar="ماذا لو لم يعرف الإجابة؟">What if it does not know the answer?</summary><p data-ar="يقول ذلك صراحة ويحوّل المحادثة إليك، ولا يخترع سعرًا أو موعدًا.">It says so and passes the chat to you. It does not invent a price or a date.</p></details>
+    <details><summary data-ar="كم يستغرق الإعداد؟">How long does setup take?</summary><p data-ar="نحو عشرين دقيقة: تضيف منتجاتك وسياسة الاسترجاع وأوقات العمل. (تقدير تجريبي)">About twenty minutes: add your products, return policy and hours. (Sample estimate.)</p></details>
+    <details><summary data-ar="أين تُحفظ رسائلي؟">Where are my messages kept?</summary><p data-ar="هذا منتج تجريبي غير حقيقي، فلا تُحفظ أي رسائل. في منتج فعلي تُذكر هنا منطقة التخزين ومدة الاحتفاظ.">This product is fictional, so nothing is stored. A real one would state the storage region and retention period here.</p></details>
+  </div>
+</section>
+
+<section class="start" id="start" aria-labelledby="s-h">
+  <h2 id="s-h" data-ar="جرّبه على رسائل الغد">Try it on tomorrow’s messages</h2>
+  <p data-ar="أربعة عشر يومًا مجانًا بلا بطاقة. (عرض تجريبي)">Fourteen days free, no card. (Sample offer.)</p>
+  <form data-demo>
+    <label><span data-ar="بريد العمل">Work email</span><input type="email" name="email" autocomplete="email" required dir="ltr"></label>
+    <button class="btn solid" data-ar="أنشئ حسابي">Create my account</button>
+    <p role="status"></p>
+  </form>
+</section>
+</main>
+
+<footer class="wrap">
+  <p data-ar="رديف منتج تخيّلي صُمم لأغراض العرض.">Radif is a fictional product made for this demo.</p>
+  <p class="demo-note">Demo concept, designed &amp; developed by <a href="https://github.com/mohamedabdelaadim" rel="noopener" target="_blank">Mohamed Abdelaadim</a></p>
+</footer>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
